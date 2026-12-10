@@ -1,1 +1,1 @@
-print("Hello class")
+print("Welcome to Git")
